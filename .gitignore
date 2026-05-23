@@ -1,0 +1,22 @@
+# JMeter Results
+*.jtl
+*.log
+
+# Reports
+jmeter/reports/*
+jmeter/results/*
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Sensitive files
+*.secrets.properties
+
+# Generated dashboards
+**/dashboard/
